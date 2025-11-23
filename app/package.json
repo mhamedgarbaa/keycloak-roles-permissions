@@ -1,0 +1,35 @@
+{
+  "name": "keycloak-roles-app",
+  "version": "1.0.0",
+  "description": "Application Node.js avec authentification Keycloak et gestion des rôles",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": [
+    "keycloak",
+    "authentication",
+    "authorization",
+    "roles",
+    "permissions",
+    "express",
+    "nodejs"
+  ],
+  "author": "Mhamed Garbaa",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "jsonwebtoken": "^9.0.2",
+    "jwks-rsa": "^3.1.0",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
